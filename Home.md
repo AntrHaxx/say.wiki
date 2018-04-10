@@ -2,11 +2,6 @@
 
 Say is a text to speech program for Debian based systems. This tool allows you to read texts from many sources orally. Read text can be output to an audio file saved on your system.
 
-* [Say!](Home)
-* [Man](Man)
-* [Help](Help)
-* [Examples](Examples)
-
 ## Flexible
 
 The **say** command accepts all types of call that can be made within a terminal.
@@ -132,6 +127,14 @@ You can combine it with basic options this way:
 #### --output
 
 **-o, --output** option allows you to save the read text as an audio file. Currently, only *.wav* format is supported. This option can be combined to any say call except **--config**
+
+Simple example
+
+`say --output path/to/file.wav Hello World!`
+
+Example with custom configuration
+
+`say -l en-US -v 1.5 --output path/to/file.wav This audio file has a loud US English voice`
 
 ## RTFM
 
