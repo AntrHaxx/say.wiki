@@ -4,6 +4,7 @@ Say is a small text to speech program for Debian based systems. This tool allows
 
 * [Say!](Home)
 * [Man](Man)
+* [Help](Help)
 * [Examples](Examples)
 
 ## Flexible
