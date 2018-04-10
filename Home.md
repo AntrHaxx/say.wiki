@@ -2,6 +2,10 @@
 
 Say is a small text to speech program for Debian based systems. This tool allows you to read texts from many sources orally.
 
+* [Say!](Home)
+* [Man](Man)
+* [Examples](Examples)
+
 ## Flexible
 
 The **say** command accepts all types of call that can be made within a terminal.
